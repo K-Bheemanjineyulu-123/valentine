@@ -10,7 +10,7 @@
             justify-content: center;
             align-items: center;
             height: 100vh;
-            font-family: 'Arial', sans-serif;
+            font-family: Arial, sans-serif;
             margin: 0;
         }
 
@@ -20,7 +20,7 @@
             border-radius: 15px;
             text-align: center;
             box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-            width: 300px;
+            width: 320px;
         }
 
         h1 {
@@ -53,14 +53,17 @@
 <body>
 
 <div class="card">
-    <h1 id="question">Will you be my Valentine? 💕</h1>
+    <h1 id="question">Hey Lakshmi 💕<br>Will you be my Valentine?</h1>
 
     <div id="buttons">
         <button class="yes" onclick="sayYes()">Yes 💖</button>
         <button class="no" onclick="sayNo()">No 😜</button>
     </div>
 
-    <h1 id="message" class="hidden">Yayyyy! 💘🥰<br>I Love You ❤️</h1>
+    <h1 id="message" class="hidden">
+        Yayyyy Lakshmi! 💘🥰<br>
+        You just made me the happiest ❤️
+    </h1>
 </div>
 
 <script>
@@ -71,7 +74,7 @@
     }
 
     function sayNo() {
-        alert("Wrong button 😜 Try again ❤️");
+        alert("No escape 😜 Try YES ❤️");
     }
 </script>
 
